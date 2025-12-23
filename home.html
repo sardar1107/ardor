@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой личный сайт</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+            margin: 20px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body><!-- Заголовок с именем -->
+  <h1>Юсупов Сардар</h1><!-- Аватар эмодзи вместо картинки -->
+  <div style="font-size: 100px;">
+   👤
+  </div><!-- Параграфы о себе -->
+  <p>Меня зовут Сардар, честно о себе не хочу рассказывать, но могу сказать одно — мне эти курсы нравятся по HTML.</p>
+  <p>Мне интересно разбираться в том, как работают сайты и как они выглядят изнутри.</p>
+  <p>Я стараюсь каждый день изучать что-то новое в программировании и дизайне.</p>
+  <p>В будущем я хочу создавать красивые и удобные сайты для людей.</p><!-- Неупорядоченный список интересов -->
+  <h2>Мои интересы</h2>
+  <ul>
+   <li>Программирование</li>
+   <li>Дзюдо</li>
+   <li>Религия</li>
+  </ul><!-- Упорядоченный список целей -->
+  <h2>Мои цели</h2>
+  <ol>
+   <li>Призер олимпиады</li>
+   <li>Топ 10 по разработкам</li>
+   <li>Работать в стране моей мечты</li>
+  </ol><!-- Ссылка на соцсеть -->
+  <h2>Мои ссылки</h2><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Мой GitHub</a>
+  <script>
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig: {},
+                onConfigChange: async () => {},
+                mapToCapabilities: () => ({
+                    recolorables: [],
+                    borderables: [],
+                    fontEditable: undefined,
+                    fontSizeable: undefined
+                }),
+                mapToEditPanelValues: () => new Map()
+            });
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b26dae6a218527d',t:'MTc2NjQ4MjM4Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
